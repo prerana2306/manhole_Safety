@@ -1,0 +1,242 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "password123",
+      "role": "supervisor"
+    }
+  ],
+  "workers": [
+    {
+      "id": "W001",
+      "name": "Ramesh Kumar",
+      "age": 45,
+      "medical_history": "None",
+      "medical_conditions": [
+        "None"
+      ],
+      "experience_years": 15,
+      "risk_history": "None",
+      "incidents_count": 0,
+      "last_work_date": "2023-10-12",
+      "fitness_status": "Fit",
+      "risk_category": "Low",
+      "location": {
+        "zone": "Zone A - North",
+        "city": "Mumbai",
+        "manhole_id": "MH-102",
+        "type": "Inspection"
+      }
+    },
+    {
+      "id": "W002",
+      "name": "Suresh Patil",
+      "age": 52,
+      "medical_history": "Mild Asthma",
+      "medical_conditions": [
+        "Mild Asthma",
+        "High BP"
+      ],
+      "experience_years": 20,
+      "risk_history": "Respiratory Issue (2019)",
+      "incidents_count": 2,
+      "last_work_date": "2023-09-28",
+      "fitness_status": "Caution",
+      "risk_category": "High",
+      "location": {
+        "zone": "Zone B - Industrial",
+        "city": "Pune",
+        "manhole_id": "MH-505",
+        "type": "Cleaning"
+      }
+    },
+    {
+      "id": "W003",
+      "name": "Amit Singh",
+      "age": 28,
+      "medical_history": "None",
+      "medical_conditions": [
+        "None"
+      ],
+      "experience_years": 5,
+      "risk_history": "None",
+      "incidents_count": 0,
+      "last_work_date": "2023-11-05",
+      "fitness_status": "Fit",
+      "risk_category": "Low",
+      "location": {
+        "zone": "Zone C - Central",
+        "city": "Nagpur",
+        "manhole_id": "MH-201",
+        "type": "Repair"
+      }
+    },
+    {
+      "id": "W004",
+      "name": "Vikram Singh",
+      "age": 35,
+      "medical_history": "Minor Knee Injury",
+      "medical_conditions": [
+        "Knee Pain"
+      ],
+      "experience_years": 8,
+      "risk_history": "Slip & Fall (2021)",
+      "incidents_count": 1,
+      "last_work_date": "2023-10-30",
+      "fitness_status": "Fit",
+      "risk_category": "Medium",
+      "location": {
+        "zone": "Zone A - North",
+        "city": "Mumbai",
+        "manhole_id": "MH-115",
+        "type": "Inspection"
+      }
+    },
+    {
+      "id": "W005",
+      "name": "Rahul Verma",
+      "age": 30,
+      "medical_history": "None",
+      "medical_conditions": [
+        "None"
+      ],
+      "experience_years": 6,
+      "risk_history": "None",
+      "incidents_count": 0,
+      "last_work_date": "2023-11-01",
+      "fitness_status": "Fit",
+      "risk_category": "Low",
+      "location": {
+        "zone": "Zone D - South",
+        "city": "Thane",
+        "manhole_id": "MH-303",
+        "type": "Cleaning"
+      }
+    },
+    {
+      "id": "W006",
+      "name": "Deepak Gupta",
+      "age": 41,
+      "medical_history": "Sinusitis",
+      "medical_conditions": [
+        "Chronic Sinusitis"
+      ],
+      "experience_years": 12,
+      "risk_history": "Dizziness (2022)",
+      "incidents_count": 1,
+      "last_work_date": "2023-09-15",
+      "fitness_status": "Caution",
+      "risk_category": "Medium",
+      "location": {
+        "zone": "Zone B - Industrial",
+        "city": "Pune",
+        "manhole_id": "MH-510",
+        "type": "Repair"
+      }
+    }
+  ],
+  "sessions": [
+    {
+      "workerId": "W003",
+      "workerName": "Amit Singh",
+      "duration": 29,
+      "avgHeartRate": 80,
+      "maxGasLevel": 5,
+      "alerts": 0,
+      "timestamp": "2026-02-08T19:49:04.912Z"
+    },
+    {
+      "workerId": "W001",
+      "workerName": "Ramesh Kumar",
+      "duration": 24,
+      "avgHeartRate": 80,
+      "maxGasLevel": 7,
+      "alerts": 0,
+      "timestamp": "2026-02-08T09:01:09.572Z"
+    },
+    {
+      "workerId": "W001",
+      "workerName": "Ramesh Kumar",
+      "duration": 2,
+      "avgHeartRate": 80,
+      "maxGasLevel": 9,
+      "alerts": 0,
+      "timestamp": "2026-02-08T08:55:53.333Z"
+    },
+    {
+      "workerId": "W001",
+      "workerName": "Ramesh Kumar",
+      "duration": 28,
+      "avgHeartRate": 80,
+      "maxGasLevel": 11,
+      "alerts": 0,
+      "timestamp": "2026-02-08T08:54:56.974Z"
+    },
+    {
+      "workerId": "W003",
+      "workerName": "Amit Singh",
+      "duration": 4,
+      "avgHeartRate": 80,
+      "maxGasLevel": 10,
+      "alerts": 0,
+      "timestamp": "2026-02-08T06:13:58.921Z"
+    },
+    {
+      "workerId": "W006",
+      "workerName": "Deepak Gupta",
+      "duration": 450,
+      "avgHeartRate": 82,
+      "maxGasLevel": 12,
+      "alerts": 0,
+      "timestamp": "2026-02-08T10:15:00.000Z"
+    },
+    {
+      "workerId": "W002",
+      "workerName": "Suresh Patil",
+      "duration": 120,
+      "avgHeartRate": 110,
+      "maxGasLevel": 45,
+      "alerts": 2,
+      "timestamp": "2026-02-08T09:30:00.000Z",
+      "notes": "Emergency extraction due to gas spike"
+    },
+    {
+      "workerId": "W001",
+      "workerName": "Ramesh Kumar",
+      "duration": 1800,
+      "avgHeartRate": 75,
+      "maxGasLevel": 5,
+      "alerts": 0,
+      "timestamp": "2026-02-07T16:00:00.000Z"
+    },
+    {
+      "workerId": "W003",
+      "workerName": "Amit Singh",
+      "duration": 945,
+      "avgHeartRate": 88,
+      "maxGasLevel": 18,
+      "alerts": 0,
+      "timestamp": "2026-02-07T14:20:00.000Z"
+    },
+    {
+      "workerId": "W004",
+      "workerName": "Vikram Singh",
+      "duration": 300,
+      "avgHeartRate": 95,
+      "maxGasLevel": 8,
+      "alerts": 1,
+      "timestamp": "2026-02-06T11:45:00.000Z",
+      "notes": "Fall detected - False alarm"
+    },
+    {
+      "workerId": "W005",
+      "workerName": "Rahul Verma",
+      "duration": 2100,
+      "avgHeartRate": 72,
+      "maxGasLevel": 4,
+      "alerts": 0,
+      "timestamp": "2026-02-06T09:00:00.000Z"
+    }
+  ]
+}
